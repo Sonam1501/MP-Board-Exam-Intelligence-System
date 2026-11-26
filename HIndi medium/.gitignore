@@ -60,3 +60,4 @@ htmlcov/
 
 # Custom files
 fetch_error.py   # if this contains credentials or sensitive data
+scratch_services_backup.py
